@@ -1,0 +1,6 @@
+aiogram>=2.25,<3.0
+python-dotenv
+supabase>=2.7.4
+fastapi
+uvicorn
+pydantic

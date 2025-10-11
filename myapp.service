@@ -1,0 +1,16 @@
+[Unit]
+Description=My Python App
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/app
+EnvironmentFile=/etc/myapp.env
+ExecStart=/home/ubuntu/app/venv/bin/python /home/ubuntu/app/main.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
